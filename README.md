@@ -49,7 +49,6 @@ class zomatoAdmin(admin.ModelAdmin):
 
 ## OUTPUT
 
-![alt text](<../Screenshot 2026-12-01 140159.png>)
-
+![alt text](<ormapp/Screenshot 2026-12-01 140159.png>)
 ## RESULT
 Thus the program for creating E-commerce website database using ORM hass been executed successfully
